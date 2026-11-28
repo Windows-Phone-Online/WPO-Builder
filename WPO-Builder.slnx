@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Source/WPO.Builder/WPO.Builder.csproj" />
+  <Project Path="Source/WPO.Builder.Guest/WPO.Builder.Guest.csproj" />
+</Solution>

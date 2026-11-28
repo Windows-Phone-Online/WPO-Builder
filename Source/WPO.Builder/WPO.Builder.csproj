@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>WPO-Build</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="LTRData.DiscUtils.Fat" Version="1.0.91" />
+    <PackageReference Include="LTRData.DiscUtils.Ntfs" Version="1.0.91" />
+    <PackageReference Include="System.IO.Hashing" Version="11.0.0-rc.3.26522.148" />
+  </ItemGroup>
+</Project>

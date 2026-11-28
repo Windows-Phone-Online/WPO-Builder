@@ -1,0 +1,13 @@
+artifacts/
+bin/
+obj/
+.vs/
+.wpo-cache/
+*.user
+*.log
+*.tar
+*.img
+*.ext2
+*.squashfs
+*.efi
+*.elf
