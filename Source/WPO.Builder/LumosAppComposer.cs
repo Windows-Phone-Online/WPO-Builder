@@ -42,9 +42,12 @@ public static class LumosAppComposer
 
         if (!forceRemote)
         {
-            String siblingUnderApps = Path.Combine(parentDir, "LUMOS-Apps", app.Repo);
-            if (Directory.Exists(siblingUnderApps))
-                return siblingUnderApps;
+            foreach (String appsFolder in new[] { "LUMOS-Apps", "lumos-apps" })
+            {
+                String siblingUnderApps = Path.Combine(parentDir, appsFolder, app.Repo);
+                if (Directory.Exists(siblingUnderApps))
+                    return siblingUnderApps;
+            }
 
             String siblingDirect = Path.Combine(parentDir, app.Repo);
             if (Directory.Exists(siblingDirect))

@@ -1,6 +1,6 @@
 # WPO-Builder
 
-Cross-platform .NET 11 CLI (`WPO-Build`) that builds bootloaders, initramfs images, device kernels, [LUMOS](https://github.com/Open-System-Query/LUMOS) images, and verified flashable `ext2` partitions on Windows, Linux, and macOS.
+Cross-platform .NET 11 CLI (`WPO-Build`) that builds bootloaders, initramfs images, device kernels, [LUMOS](https://github.com/Open-System-Query/lumos) images, and verified flashable `ext2` partitions on Windows, Linux, and macOS.
 
 [![License: GPL-2.0-only](https://img.shields.io/badge/License-GPL--2.0--only-blue.svg)](LICENSE)
 
@@ -86,11 +86,11 @@ dotnet run --project Source/WPO.Builder -c Release -- os \
 
 ## 5. Companion Repositories
 
-- Operating system: [LUMOS](https://github.com/Open-System-Query/LUMOS)
-- Host servicing and flashing tools: [WPO-Tools](https://github.com/Windows-Phone-Online/WPO-Tools)
-- Bootloader: [WPO-Bootloader](https://github.com/Windows-Phone-Online/WPO-Bootloader)
-- Shared Linux early userspace: [WPO-Linux-Core](https://github.com/Windows-Phone-Online/WPO-Linux-Core)
-- Reference device BSP: [WPO-Device-Nokia-Lumia-1520](https://github.com/Windows-Phone-Online/WPO-Device-Nokia-Lumia-1520)
+- Operating system: [LUMOS](https://github.com/Open-System-Query/lumos)
+- Host servicing and flashing tools: [WPO-Tools](https://github.com/Windows-Phone-Online/wpo-tools)
+- Bootloader: [WPO-Bootloader](https://github.com/Windows-Phone-Online/wpo-bootloader)
+- Shared Linux early userspace: [WPO-Linux-Core](https://github.com/Windows-Phone-Online/wpo-linux-core)
+- Reference device BSP: [WPO-Device-Nokia-Lumia-1520](https://github.com/Windows-Phone-Online/wpo-device-nokia-lumia-1520)
 
 ---
 
